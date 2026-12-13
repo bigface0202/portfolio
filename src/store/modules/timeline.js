@@ -6,7 +6,7 @@ export default {
         id: 't1',
         year: 'Feb., 1993',
         org: 'Fukui, Japan',
-        desc: 'Borned',
+        desc: 'My birth date',
         icon: 'mdi-baby',
         color: 'blue lighten-2'
       },
